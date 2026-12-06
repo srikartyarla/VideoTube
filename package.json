@@ -1,0 +1,29 @@
+{
+  "name": "youtube_clone",
+  "version": "1.0.0",
+  "description": "Backend for responsive Youtube Clone",
+  "keywords": [
+    "Srikar",
+    "Udemy",
+    "YoutTubeClone",
+    "Backend",
+    "Express"
+  ],
+  "license": "ISC",
+  "author": "SrikarTyarla",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "morgan": "^1.12.1",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
