@@ -9,7 +9,7 @@ const consoleLogFormat = format.combine(
   format.colorize(),
   format.printf(({ level, message, timestamp }) => {
     return `${level}: ${message}`;
-  }),
+  })
 );
 
 // Create a Winston logger
